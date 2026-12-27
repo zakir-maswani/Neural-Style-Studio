@@ -1,0 +1,11 @@
+.DS_Store
+**/.DS_Store
+
+# Ignore Python bytecode directories
+__pycache__/
+**/__pycache__/
+*.pyc
+.vscode
+
+static/uploads/*
+!static/uploads/.gitkeep
