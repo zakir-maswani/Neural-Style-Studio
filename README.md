@@ -123,7 +123,6 @@ Issues and pull requests are welcome. Fork the repo, create a branch, commit you
 ## 🙏 Acknowledgements
 
 - Method: Huang and Belongie, [*Arbitrary Style Transfer in Real-time with Adaptive Instance Normalization*](https://arxiv.org/abs/1703.06868), ICCV 2017.
-- Based on [NST-Neural-Style-Transfer](https://github.com/codedbydevansh/NST-Neural-Style-Transfer-) by codedbydevansh.
 
 ## 👤 Author
 
